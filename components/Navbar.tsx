@@ -14,7 +14,7 @@ export const Navbar = () => {
 
             <ul>
                 <Link href="/">Home</Link>
-                <Link href="/">Events</Link>
+                <Link href="/">Events Hub</Link>
                 <Link href="/">Create Events</Link>
             </ul>
         </nav>
